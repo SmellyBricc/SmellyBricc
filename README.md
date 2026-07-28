@@ -2,17 +2,17 @@
 
 Software engineer building browser-native systems you can inspect, question, and break.
 
-[Live portfolio](https://smellybricc.github.io/verify/cv/) ·
+[Live portfolio](https://kubaopoczka.github.io/verify/cv/) ·
 [LinkedIn](https://www.linkedin.com/in/kubaopoczka/) ·
 [Launch post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7487977546567999488/)
 
 ## Systems you can break
 
-<a href="https://smellybricc.github.io/faultline/">
-  <img src="https://raw.githubusercontent.com/SmellyBricc/faultline/main/output/playwright/faultline-desktop.png" alt="Faultline distributed-systems failure laboratory" width="100%">
+<a href="https://kubaopoczka.github.io/faultline/">
+  <img src="https://raw.githubusercontent.com/KubaOpoczka/faultline/main/output/playwright/faultline-desktop.png" alt="Faultline distributed-systems failure laboratory" width="100%">
 </a>
 
-### [Faultline](https://smellybricc.github.io/faultline/)
+### [Faultline](https://kubaopoczka.github.io/faultline/)
 
 Break a deterministic five-node distributed system and watch routing, quorum, latency, dropped writes, and recovery reconcile the same state.
 
@@ -21,18 +21,18 @@ Break a deterministic five-node distributed system and watch routing, quorum, la
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://smellybricc.github.io/signal-garden/">
-        <img src="https://raw.githubusercontent.com/SmellyBricc/signal-garden/main/output/playwright/signal-garden-desktop.png" alt="Signal Garden audio-reactive generative instrument">
+      <a href="https://kubaopoczka.github.io/signal-garden/">
+        <img src="https://raw.githubusercontent.com/KubaOpoczka/signal-garden/main/output/playwright/signal-garden-desktop.png" alt="Signal Garden audio-reactive generative instrument">
       </a>
-      <h3><a href="https://smellybricc.github.io/signal-garden/">Signal Garden</a></h3>
+      <h3><a href="https://kubaopoczka.github.io/signal-garden/">Signal Garden</a></h3>
       <p>Turn microphone or local audio into a reproducible generative organism. The signal never leaves the browser.</p>
       <p><code>Web Audio</code> <code>Canvas</code> <code>local-only</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://smellybricc.github.io/second-order/">
-        <img src="https://raw.githubusercontent.com/SmellyBricc/second-order/main/output/playwright/second-order-desktop.png" alt="Second Order counterfactual decision laboratory">
+      <a href="https://kubaopoczka.github.io/second-order/">
+        <img src="https://raw.githubusercontent.com/KubaOpoczka/second-order/main/output/playwright/second-order-desktop.png" alt="Second Order counterfactual decision laboratory">
       </a>
-      <h3><a href="https://smellybricc.github.io/second-order/">Second Order</a></h3>
+      <h3><a href="https://kubaopoczka.github.io/second-order/">Second Order</a></h3>
       <p>Change one assumption and trace 10,000 seeded futures through a visible causal model.</p>
       <p><code>Monte Carlo</code> <code>Web Worker</code> <code>shareable state</code></p>
     </td>
@@ -52,10 +52,10 @@ Each repository includes its architecture, security model, tests, live deploymen
 
 ## Other work
 
-- [Verify](https://smellybricc.github.io/verify/) — verify a genuine 2048-bit RSA/DKIM signature in the browser without a crypto library.
-- [Zustand DevTools](https://github.com/SmellyBricc/zustand-devtools) — inspect live React state, timelines, and safe time travel from Chrome DevTools.
-- [Evidence Studio](https://smellybricc.github.io/evidence-studio-site/) — local-first accessibility evidence workflow with a downloadable standalone report.
-- [Auditable CV](https://smellybricc.github.io/verify/cv/) — a CV whose public claims check themselves against live GitHub and npm data.
+- [Verify](https://kubaopoczka.github.io/verify/) — verify a genuine 2048-bit RSA/DKIM signature in the browser without a crypto library.
+- [Zustand DevTools](https://github.com/KubaOpoczka/zustand-devtools) — inspect live React state, timelines, and safe time travel from Chrome DevTools.
+- [Evidence Studio](https://kubaopoczka.github.io/evidence-studio-site/) — local-first accessibility evidence workflow with a downloadable standalone report.
+- [Auditable CV](https://kubaopoczka.github.io/verify/cv/) — a CV whose public claims check themselves against live GitHub and npm data.
 
 ## How I work
 
