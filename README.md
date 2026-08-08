@@ -1,10 +1,29 @@
 # KubaOpoczka
 
-Software engineer building browser-native systems you can inspect, question, and break.
+Software engineer shipping Chrome extensions and developer tools with inspectable proof, narrow privacy boundaries, and honest limits.
 
 [Live portfolio](https://kubaopoczka.github.io/verify/cv/) ·
-[LinkedIn](https://www.linkedin.com/in/kubaopoczka/) ·
-[Launch post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7487977546567999488/)
+[LinkedIn](https://www.linkedin.com/in/kubaopoczka/)
+
+## Public Chrome tools
+
+### [Zustand DevTools](https://chromewebstore.google.com/detail/zustand-devtools/flobjdlebndfbpojaepdgnpgflfbelmj)
+
+A dedicated Chrome DevTools panel and npm bridge for registered Zustand stores: live state, a cross-store action timeline, safe in-memory time travel, and optional Pro Trace Sessions with path-level diffs and redacted exports.
+
+`TypeScript` `Zustand 4/5` `Chrome MV3` `100 automated tests` `no telemetry`
+
+[Interactive demo](https://kubaopoczka.github.io/zustand-devtools-site/) ·
+[Source](https://github.com/KubaOpoczka/zustand-devtools) ·
+[npm bridge](https://www.npmjs.com/package/zustand-devtools-bridge)
+
+### [Evidence Studio](https://chromewebstore.google.com/detail/evidence-studio/afnfhhfbcbgagblgankihdfejaiccjdn)
+
+A local-first workspace that keeps accessibility findings, page context, protected screenshots, retests and client-ready report drafts connected. Capture happens only after a toolbar click; project data stays in the browser.
+
+`React` `TypeScript` `IndexedDB` `77 extension tests` `15 website tests`
+
+[Product site and live demo](https://evidence-studio-site.pages.dev/)
 
 ## Systems you can break
 
@@ -50,11 +69,11 @@ The July 2026 launch check for these three systems produced:
 
 Each repository includes its architecture, security model, tests, live deployment, and honest limitations.
 
+The two Chrome products add 192 more automated checks across their extension and website suites. Test counts are evidence of covered cases, not a claim that defects are impossible; I have published the failures that earlier green tests missed.
+
 ## Other work
 
 - [Verify](https://kubaopoczka.github.io/verify/) — verify a genuine 2048-bit RSA/DKIM signature in the browser without a crypto library.
-- [Zustand DevTools](https://github.com/KubaOpoczka/zustand-devtools) — inspect live React state, timelines, and safe time travel from Chrome DevTools.
-- [Evidence Studio](https://kubaopoczka.github.io/evidence-studio-site/) — local-first accessibility evidence workflow with a downloadable standalone report.
 - [Auditable CV](https://kubaopoczka.github.io/verify/cv/) — a CV whose public claims check themselves against live GitHub and npm data.
 
 ## How I work
